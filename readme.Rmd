@@ -1,0 +1,14 @@
+---
+title: "README"
+author: "CJB"
+date: "2025-11-16"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Markdown
+
+This documentation is for a map of areas over 3000m in the Sierras.
